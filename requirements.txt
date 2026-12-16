@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+rasterio
+shapely>=2
+lightgbm
+torch
+pyarrow
+s3fs

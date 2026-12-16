@@ -1,0 +1,19 @@
+# Sen1Floods11 imagery and labels must never be committed (no open licence found)
+*.tif
+*.tiff
+s1f/
+work/
+data/raw/
+data/sen1floods11/
+# large intermediates
+*.pkl
+*.npz
+*.nc
+*.zarr/
+pred_*/
+# python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
